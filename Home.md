@@ -7,7 +7,7 @@ Script for translating LateX documents into spip code. It translates text format
 
 if output_file is not provided, the output is sent in a new text file "output.spip"
 
-## Requirement
+## Requirements
 For advanced latex graphics:
 * a system installation of latex
 * Imagemagik convert
