@@ -1,9 +1,9 @@
-# Tex2Spip
+# LateX2Spip
 
 Script for translating LateX documents into spip code. It translates text formating such as titles, itemize or math. Advanced lateX graphics such as pgfplot or pstricks are compiled with the system command.
 
 ## Usage
-`python input_file.tex output_file`
+`python latex2spip.py input_file.tex output_file`
 
 if output_file is not provided, the output is sent in a new text file "output.spip"
 
